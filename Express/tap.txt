@@ -1,0 +1,23 @@
+npm init -y
+make a rest api 
+perform crud operation using mongodb
+
+localhost:8000, get => this i get method
+localhost:8000, post => this is post method
+
+
+
+
+localhost:8000/job
+post => created successfully 
+get => read successfully
+
+localhost:8000/job/:id
+get => read successfully
+patch => update successfully
+delete => delete successfully
+
+
+connect backend with mongodb database
+schema model
+for job, product, user
